@@ -2,6 +2,8 @@
 
 Leges Universum brings three services together around a single B2B transaction. A buyer can trace what it ordered, what it accepted and what it paid. The link between those records is the agreement between buyer and supplier.
 
+**Latest stable release** · [Download DueByte Home](https://duebyte.com/native.html#home) (node and wallet for Windows or Linux) · [Download DueByte Server](https://duebyte.com/native.html#server) (node for Linux servers)
+
 | Stage | What companies do |
 | --- | --- |
 | Find a counterparty on [Sun·Phi](https://sun-phi.com/) | Buyers find suppliers of goods, contract work and professional services. They compare offerings against their requirements. |
