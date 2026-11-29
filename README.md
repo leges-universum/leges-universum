@@ -1,6 +1,6 @@
 # DueByte / Sun·Phi / AI Agent Online
 
-Leges Universum brings three services together around a single B2B transaction. A buyer can trace what it ordered, what it accepted and what it paid. The link between those records is the agreement between buyer and supplier.
+Companies can find a trading partner on Sun·Phi, agree on terms with AI Agent Online and settle the invoice through DueByte. Both parties can verify the payment receipt against the invoice and see exactly which goods, work or services the payment covers. [Project advantages](https://duebyte.com/market-position.html#advantages)
 
 **Latest stable release** · [Download DueByte Home](https://duebyte.com/native.html#home) (node and wallet for Windows or Linux) · [Download DueByte Server](https://duebyte.com/native.html#server) (node for Linux servers)
 
